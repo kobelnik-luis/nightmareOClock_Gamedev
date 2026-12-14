@@ -112,3 +112,43 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# ===== Sistema operacional =====
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===== Editores / IDEs =====
+# Rider
+.idea/
+# VS Code: versiona apenas as configurações compartilhadas
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+.history/
+
+# ===== Builds de plataforma fora das pastas padrão =====
+*.ipa
+*.exe
+*.x86_64
+/[Bb]uild*/
+
+# ===== Segredos (chaves, keystores, configs locais) =====
+*.keystore
+*.jks
+*.env
+.env*
+
+# ===== Utilitários / lixo =====
+*.swp
+*~
+*.orig
