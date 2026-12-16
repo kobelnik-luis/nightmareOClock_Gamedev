@@ -1,16 +1,12 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class ChangeScene : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [SerializeField] private string SceneName;
 
-    // Update is called once per frame
-    void Update()
+    public void ChangeToScene(string SceneName)
     {
-        
+        SceneManager.LoadScene(SceneName);
     }
 }
